@@ -32,4 +32,15 @@ VALUES
     ('Plastic Bucket', '20 litre plastic bucket', 'Household', 2800.00, 8);
     
     
-    
+    -- Retrieve and filter products
+SELECT * FROM products;
+SELECT name, price, quantity FROM products;
+SELECT * FROM products WHERE category = 'Food';
+SELECT * FROM products WHERE price > 5000;
+SELECT * FROM products WHERE quantity < 10;
+
+-- Sort and limit products
+SELECT * FROM products ORDER BY name ASC;
+SELECT * FROM products ORDER BY price DESC;
+SELECT * FROM products ORDER BY price ASC LIMIT 5;
+SELECT * FROM products ORDER BY quantity DESC LIMIT 3;
