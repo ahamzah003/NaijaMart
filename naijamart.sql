@@ -52,3 +52,10 @@ SELECT * FROM products WHERE id = 1;
 UPDATE products SET quantity = 120 WHERE id = 2;
 SELECT * FROM products WHERE id = 2;
 
+UPDATE products SET category = 'Dairy' WHERE id = 4;
+SELECT * FROM products WHERE id = 4;
+
+-- Delete a product and verify
+DELETE FROM products WHERE id = 11;
+SELECT * FROM products;
+
