@@ -49,3 +49,6 @@ SELECT * FROM products ORDER BY quantity DESC LIMIT 3;
 UPDATE products SET price = 10000.00 WHERE id = 1;
 SELECT * FROM products WHERE id = 1;
 
+UPDATE products SET quantity = 120 WHERE id = 2;
+SELECT * FROM products WHERE id = 2;
+
