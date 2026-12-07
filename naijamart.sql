@@ -44,3 +44,8 @@ SELECT * FROM products ORDER BY name ASC;
 SELECT * FROM products ORDER BY price DESC;
 SELECT * FROM products ORDER BY price ASC LIMIT 5;
 SELECT * FROM products ORDER BY quantity DESC LIMIT 3;
+
+-- Update products
+UPDATE products SET price = 10000.00 WHERE id = 1;
+SELECT * FROM products WHERE id = 1;
+
