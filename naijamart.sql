@@ -13,3 +13,23 @@ CREATE TABLE products (
 );
 
 SHOW TABLES;
+
+DESCRIBE products;
+
+-- Insert products
+INSERT INTO products (name, description, category, price, quantity)
+VALUES
+    ('Rice 5kg', 'Bag of local rice', 'Food', 9500.00, 25),
+    ('Indomie Noodles', 'Chicken flavour noodles', 'Food', 350.00, 100),
+    ('Milo 400g', 'Chocolate malt beverage', 'Beverages', 4500.00, 18),
+    ('Peak Milk 400g', 'Powdered milk', 'Beverages', 6500.00, 15),
+    ('Electric Kettle', '1.7 litre electric kettle', 'Electronics', 15000.00, 5),
+    ('Standing Fan', '16 inch standing fan', 'Electronics', 45000.00, 4),
+    ('Omo Detergent 1kg', 'Laundry detergent', 'Household', 3200.00, 30),
+    ('Vegetable Oil 1L', 'Cooking oil', 'Food', 3500.00, 20),
+    ('Plantain Chips', 'Crunchy plantain snack', 'Snacks', 500.00, 60),
+    ('Gala Sausage Roll', 'Sausage pastry snack', 'Snacks', 400.00, 40),
+    ('Plastic Bucket', '20 litre plastic bucket', 'Household', 2800.00, 8);
+    
+    
+    
